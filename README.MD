@@ -46,6 +46,7 @@ Este projeto implementa um controle remoto universal que permite gerenciar diver
 
 1. Clone o repositório: <br>
 `git clone https://github.com/plucasm/command-controle-residencial` <br>
+`cd command-controle-residencial` <br>
 `cd controledeautomacao` 
 <br><br>
 2. Compile o projeto: <br>
